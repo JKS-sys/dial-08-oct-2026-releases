@@ -2,6 +2,14 @@
 
 Newest first. Downloads: https://github.com/JKS-sys/dial-08-oct-2026-releases/releases/latest · https://ipconfig.co.network/dial
 
+## Dial 1.0.35 — 05 Dec 2026
+
+- **Codes turn Dial Pro on again.** A redeemed code (7-day, monthly, yearly, any account code) left Dial on Free: the accounts server hands out its licence key without the trailing "=" and Dial refused that key, so no account licence ever verified. Dial now reads the key with or without it; a test signs a 7-day licence the way the server does and checks Dial accepts it (and still refuses another Mac's or an expired one).
+- **Several apps at maximum boost stay audible.** Fair share counted every app that sent even faint digital noise as playing; at ×20 000 000 idle browsers and players all counted, so the app you were listening to got a small slice of the output and their boosted noise filled the rest. Only real sound (above −60 dBFS before Dial's gain) counts now.
+- **Studio → Look no longer overlaps:** the Beauty switch sat on top of the first preset button when the window was wide but short. Section headers now keep their full height everywhere.
+- The upgrade dialog says what Free really gets: boost up to 500 %.
+- FEATURES.md: every feature for Free and Pro, screen by screen, ready for the website; a test keeps it in step with the app.
+
 ## Dial 1.0.34 — 08 Nov 2026
 
 - **Crash reports and the Dispatch install log use the new log box:** numbered, coloured lines with error / warning / success marks, file:line positions in green, links, paths, numbers and each kind of bracket in its own colour, and one-click copy.
