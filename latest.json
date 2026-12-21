@@ -1,14 +1,14 @@
 {
-  "version": "1.0.36",
-  "notes": "## Dial 1.0.36 — 21 Dec 2026\n\n- Dial Camera keeps showing the camera with its effects when you leave the Studio tab or switch to another app (it showed \"video is off\"): the Studio page stays inside the window while away, Dial holds off App Nap and window-covered sleep while its picture goes out, and the camera repeats the last picture for up to 5 s instead of the \"off\" card.\n\n### Install\n\nDial is a Mac app (Apple silicon — M1 and later). One download: `Dial_<version>_aarch64.dmg`.\n\n- **With Pour:** `curl -fsSL https://ipconfig.co.network/pour/install | sh` then `pour install --cask dial`\n- **By hand:** open the DMG and drag Dial into Applications. First launch: `xattr -cr /Applications/Dial.app` (Dial is self-signed, not notarized).\n- Per-app volume and the equaliser need macOS 14.4 or later.\n- Earlier Windows, Linux, ChromeOS, FreeBSD and Intel Mac builds stay on the releases page but are no longer updated.",
-  "pub_date": "2026-12-21T14:15:30Z",
+  "version": "1.0.37",
+  "notes": "## Dial 1.0.37 — 21 Dec 2026\n\n- **Rename destinations (custom RTMP too):** click a destination's name in the Live tab and type a new one. Rename in its menu works again — it, and renaming presets, scenes and beauty looks, used a pop-up macOS never showed.\n- **\"You're live\" notice:** going live now says \"Connecting to …\" at once and \"Connected — you're live on …\" with a sound and a macOS notification when the destination takes the stream (the first connect was silent).\n- **No zoom by itself:** AI framing (Track, which follows your face and zooms in) no longer turns itself back on when Dial opens; press Track when you want it. Center Stage is set again whenever a camera connects (off unless you turn it on).\n\n### Install\n\nDial is a Mac app (Apple silicon — M1 and later). One download: `Dial_<version>_aarch64.dmg`.\n\n- **With Pour:** `curl -fsSL https://ipconfig.co.network/pour/install | sh` then `pour install --cask dial`\n- **By hand:** open the DMG and drag Dial into Applications. First launch: `xattr -cr /Applications/Dial.app` (Dial is self-signed, not notarized).\n- Per-app volume and the equaliser need macOS 14.4 or later.\n- Earlier Windows, Linux, ChromeOS, FreeBSD and Intel Mac builds stay on the releases page but are no longer updated.",
+  "pub_date": "2026-12-21T16:10:10Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSUVLMDNkb2V5SHc1WkswTTJSR0FTY3RqSTlTeFJqWGlHck1HenErb2hxRGxyZzhTOU56Zllnc0hwd1BUc2FZU3BRNm4zR09lQnozYzA1S29Rc0RQVFhxdTBBcGRnaXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYyNDg1CWZpbGU6RGlhbC5hcHAudGFyLmd6CkdGaEpZRmxmWkZMN3IySTd3YllRdUJVcHI5SXprRGJOdHBzRzlPdVl6cXh3WDdZL1VJTFN1dW4yOTM0RlAvTk5TenZuQ3pISEcyS2NNdVJaOGdnTkJBPT0K",
-      "url": "https://github.com/JKS-sys/dial-08-oct-2026-releases/releases/download/v1.0.36/Dial_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSUVLMDNkb2V5SHdoR0JUWm1iVjgyc3c4M0oycmI3empTcjJhdy92RG9nVnQ3Z0kvekd0OFZFdC9NbnhZN2hsWXJRT1Bocno4aXVvR2l4V3JEdXRCeVBDTzZwVmpWQXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY5MzYzCWZpbGU6RGlhbC5hcHAudGFyLmd6CmtpazFxcE1Da29LOTZnUVRHaFBiQXRBTE5aUmRIemtGdHNNY1lHaXZwNm5TZC9mSEdsMHdVT1dycW5zUFpob2NEdEVLQjNiM1dwcGFCZ2ZTenppbEJnPT0K",
+      "url": "https://github.com/JKS-sys/dial-08-oct-2026-releases/releases/download/v1.0.37/Dial_aarch64.app.tar.gz"
     }
   },
   "downloads": {
-    "mac_arm": "Dial_1.0.36_aarch64.dmg"
+    "mac_arm": "Dial_1.0.37_aarch64.dmg"
   }
 }
