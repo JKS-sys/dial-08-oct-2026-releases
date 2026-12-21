@@ -2,6 +2,10 @@
 
 Newest first. Downloads: https://github.com/JKS-sys/dial-08-oct-2026-releases/releases/latest · https://ipconfig.co.network/dial
 
+## Dial 1.0.36 — 21 Dec 2026
+
+- Dial Camera keeps showing the camera with its effects when you leave the Studio tab or switch to another app (it showed "video is off"): the Studio page stays inside the window while away, Dial holds off App Nap and window-covered sleep while its picture goes out, and the camera repeats the last picture for up to 5 s instead of the "off" card.
+
 ## Dial 1.0.35 — 05 Dec 2026
 
 - **Codes turn Dial Pro on again.** A redeemed code (7-day, monthly, yearly, any account code) left Dial on Free: the accounts server hands out its licence key without the trailing "=" and Dial refused that key, so no account licence ever verified. Dial now reads the key with or without it; a test signs a 7-day licence the way the server does and checks Dial accepts it (and still refuses another Mac's or an expired one).
