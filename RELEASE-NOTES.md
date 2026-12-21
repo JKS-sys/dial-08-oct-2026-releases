@@ -2,6 +2,12 @@
 
 Newest first. Downloads: https://github.com/JKS-sys/dial-08-oct-2026-releases/releases/latest · https://ipconfig.co.network/dial
 
+## Dial 1.0.37 — 21 Dec 2026
+
+- **Rename destinations (custom RTMP too):** click a destination's name in the Live tab and type a new one. Rename in its menu works again — it, and renaming presets, scenes and beauty looks, used a pop-up macOS never showed.
+- **"You're live" notice:** going live now says "Connecting to …" at once and "Connected — you're live on …" with a sound and a macOS notification when the destination takes the stream (the first connect was silent).
+- **No zoom by itself:** AI framing (Track, which follows your face and zooms in) no longer turns itself back on when Dial opens; press Track when you want it. Center Stage is set again whenever a camera connects (off unless you turn it on).
+
 ## Dial 1.0.36 — 21 Dec 2026
 
 - Dial Camera keeps showing the camera with its effects when you leave the Studio tab or switch to another app (it showed "video is off"): the Studio page stays inside the window while away, Dial holds off App Nap and window-covered sleep while its picture goes out, and the camera repeats the last picture for up to 5 s instead of the "off" card.
