@@ -1,14 +1,14 @@
 {
-  "version": "1.0.38",
-  "notes": "## Dial 1.0.38 — 22 Dec 2026\n\n- **Stream log after a stream ends:** a stream that stopped by itself left no log to read. The Live tab now keeps the last stream's log, says why it ended (\"The last stream ended by itself: …\"), and starts each log with every destination's server address (never the key). Every line is also written to ~/Library/Logs/Dial/studio-stream.log.\n\n### Install\n\nDial is a Mac app (Apple silicon — M1 and later). One download: `Dial_<version>_aarch64.dmg`.\n\n- **With Pour:** `curl -fsSL https://ipconfig.co.network/pour/install | sh` then `pour install --cask dial`\n- **By hand:** open the DMG and drag Dial into Applications. First launch: `xattr -cr /Applications/Dial.app` (Dial is self-signed, not notarized).\n- Per-app volume and the equaliser need macOS 14.4 or later.\n- Earlier Windows, Linux, ChromeOS, FreeBSD and Intel Mac builds stay on the releases page but are no longer updated.",
-  "pub_date": "2026-12-22T03:21:54Z",
+  "version": "1.0.39",
+  "notes": "## Dial 1.0.39 — 22 Dec 2026\n\n- **Going live works with newer ffmpeg:** a newer ffmpeg refuses the per-input queue size Dial gave it, so ffmpeg stopped at once, over and over, and the stream ended without ever reaching the servers. Dial now notices and starts ffmpeg without it. That failure was also wrongly reported as \"the microphone couldn't be opened\" — it no longer is. The \"ended by itself\" note has a Show the log file button.\n\n### Install\n\nDial is a Mac app (Apple silicon — M1 and later). One download: `Dial_<version>_aarch64.dmg`.\n\n- **With Pour:** `curl -fsSL https://ipconfig.co.network/pour/install | sh` then `pour install --cask dial`\n- **By hand:** open the DMG and drag Dial into Applications. First launch: `xattr -cr /Applications/Dial.app` (Dial is self-signed, not notarized).\n- Per-app volume and the equaliser need macOS 14.4 or later.\n- Earlier Windows, Linux, ChromeOS, FreeBSD and Intel Mac builds stay on the releases page but are no longer updated.",
+  "pub_date": "2026-12-22T04:24:38Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSUVLMDNkb2V5SHc3NWZpK1R2bkJYTkRoL2E4d1VKL0d3dTBSR09wSjRXeE55d0o3UnZqdld4SjZLTkJXUThqNHFPUlZaeWVZNUM1cHNEbE1oZDVGWFhPZldBbjZNQXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA5NjYxCWZpbGU6RGlhbC5hcHAudGFyLmd6CjVTK0dvc2tMbVhmYTdSaXhHQ0hBUWI4VldMalVIZGdpT2tzVTRHbG5oRXpFaTRzOE1YbjVtZU90RlJUTGRCUFdiak5rWHBXVmM5TzRUcnhlbUxmYkRBPT0K",
-      "url": "https://github.com/JKS-sys/dial-08-oct-2026-releases/releases/download/v1.0.38/Dial_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSUVLMDNkb2V5SDRNc0tTNlNJWk16QU9HYkVIekhqM1ZpaXJmeis0SEZiWWFUbEtGUktZbEZtNWh5ckg1MjF4TjNYMTVUK0ZQSEppRmRqZXFrQUk1cDFlYkhIWXZjZ0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTEzNDMxCWZpbGU6RGlhbC5hcHAudGFyLmd6CnJwS2JDcXFKS00xMFppM0lpa0dBaHYvQjlXTDZwRUVtTUZDOEVlajJMT1BlL1dJclNlajA5M1Y1VHdoQjRwampoZUNPT1lmSzBhNDh5c3E2cmpDL0RBPT0K",
+      "url": "https://github.com/JKS-sys/dial-08-oct-2026-releases/releases/download/v1.0.39/Dial_aarch64.app.tar.gz"
     }
   },
   "downloads": {
-    "mac_arm": "Dial_1.0.38_aarch64.dmg"
+    "mac_arm": "Dial_1.0.39_aarch64.dmg"
   }
 }
