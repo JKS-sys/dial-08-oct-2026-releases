@@ -2,6 +2,10 @@
 
 Newest first. Downloads: https://github.com/JKS-sys/dial-08-oct-2026-releases/releases/latest · https://ipconfig.co.network/dial
 
+## Dial 1.0.38 — 22 Dec 2026
+
+- **Stream log after a stream ends:** a stream that stopped by itself left no log to read. The Live tab now keeps the last stream's log, says why it ended ("The last stream ended by itself: …"), and starts each log with every destination's server address (never the key). Every line is also written to ~/Library/Logs/Dial/studio-stream.log.
+
 ## Dial 1.0.37 — 21 Dec 2026
 
 - **Rename destinations (custom RTMP too):** click a destination's name in the Live tab and type a new one. Rename in its menu works again — it, and renaming presets, scenes and beauty looks, used a pop-up macOS never showed.
