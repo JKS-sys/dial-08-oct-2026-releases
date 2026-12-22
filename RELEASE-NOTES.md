@@ -2,6 +2,10 @@
 
 Newest first. Downloads: https://github.com/JKS-sys/dial-08-oct-2026-releases/releases/latest · https://ipconfig.co.network/dial
 
+## Dial 1.0.40 — 22 Dec 2026
+
+- **Cam sites and other RTMP servers show the stream:** with HEVC picked, Dial said "connected" but the sites showed nothing — ffmpeg refused every video packet for RTMP (the QuickTime hvc1 tag breaks FLV). HEVC now goes to YouTube only and every other destination gets H.264 by itself; the hvc1 tag is kept only for a recording on its own; and if the container ever refuses the picture again the stream ends with that reason instead of showing connected.
+
 ## Dial 1.0.39 — 22 Dec 2026
 
 - **Going live works with newer ffmpeg:** a newer ffmpeg refuses the per-input queue size Dial gave it, so ffmpeg stopped at once, over and over, and the stream ended without ever reaching the servers. Dial now notices and starts ffmpeg without it. That failure was also wrongly reported as "the microphone couldn't be opened" — it no longer is. The "ended by itself" note has a Show the log file button.
