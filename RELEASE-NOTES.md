@@ -2,6 +2,10 @@
 
 Newest first. Downloads: https://github.com/JKS-sys/dial-08-oct-2026-releases/releases/latest · https://ipconfig.co.network/dial
 
+## Dial 1.0.39 — 22 Dec 2026
+
+- **Going live works with newer ffmpeg:** a newer ffmpeg refuses the per-input queue size Dial gave it, so ffmpeg stopped at once, over and over, and the stream ended without ever reaching the servers. Dial now notices and starts ffmpeg without it. That failure was also wrongly reported as "the microphone couldn't be opened" — it no longer is. The "ended by itself" note has a Show the log file button.
+
 ## Dial 1.0.38 — 22 Dec 2026
 
 - **Stream log after a stream ends:** a stream that stopped by itself left no log to read. The Live tab now keeps the last stream's log, says why it ended ("The last stream ended by itself: …"), and starts each log with every destination's server address (never the key). Every line is also written to ~/Library/Logs/Dial/studio-stream.log.
