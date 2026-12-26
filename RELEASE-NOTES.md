@@ -2,6 +2,18 @@
 
 Newest first. Downloads: https://github.com/JKS-sys/dial-08-oct-2026-releases/releases/latest · https://ipconfig.co.network/dial
 
+## Dial 1.0.41 — 26 Dec 2026
+
+- **The live picture no longer zooms in by itself.** A Mac has one camera mode for all its apps. When a browser tab or a call opened your camera it could switch it to a 4:3 mode, and the picture was then cut to fit: only the middle 75 % was left, which looked like a zoom. While you are live, recording or using Dial Camera, Dial now holds the camera's settings so other apps can't change them, and puts them back if one already did. A zoomed preview is put back too. If the other app holds the camera itself, Dial tells you to close it.
+- **The Camera tab** shows when the camera is held, and its ↻ button now starts the camera fresh.
+- **The real live bitrate:** Dial said "0 kb/s" during a working stream, because ffmpeg gives no number when it sends to more than one place. Dial now counts what each destination really gets: the total at the top, each one's own on its card, and "connecting…" until the first one takes the stream.
+- **"Live" means live:** the headline and the badge on the picture say CONNECTING until a server has your stream, then LIVE (RECONNECTING if it drops). Dial said "Live on 1 destination" as soon as it started, also when no site had taken the stream yet.
+- **Going live starts at the first try with a newer ffmpeg:** Dial asks ffmpeg once what it supports, instead of failing and starting again two seconds later.
+- **The stream log is in the Live tab now.** It was squeezed to no height in every window, so it was never seen. It has its own box right under the live numbers, together with the reason when a stream ends by itself.
+- **The Studio's screen recorder starts again** (Studio → Screen): with a newer ffmpeg no recording started, and with any ffmpeg one without sound never did.
+- OBSBOT cameras are listed as USB cameras, not as virtual ones.
+- "Stop the stream" stays readable with the mouse on it, a note under the preview no longer pushes the buttons out of a small window, and with Track off the zoom-out button stops at the camera's whole picture.
+
 ## Dial 1.0.40 — 22 Dec 2026
 
 - **Cam sites and other RTMP servers show the stream:** with HEVC picked, Dial said "connected" but the sites showed nothing — ffmpeg refused every video packet for RTMP (the QuickTime hvc1 tag breaks FLV). HEVC now goes to YouTube only and every other destination gets H.264 by itself; the hvc1 tag is kept only for a recording on its own; and if the container ever refuses the picture again the stream ends with that reason instead of showing connected.
